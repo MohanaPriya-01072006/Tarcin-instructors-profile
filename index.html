@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Profiles | Training Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span>LearnPro</span>
+            </div>
+            <div class="nav-links">
+                <a href="#instructors" class="nav-link active">Instructors</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="animate__animated animate__fadeInDown">Learn from Industry <span class="highlight">Experts</span></h1>
+                <p class="subtitle animate__animated animate__fadeInUp">Connect with professional instructors who bring real-world experience to your learning journey.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-text">Expert Instructors</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5,000+</span>
+                        <span class="stat-text">Students Trained</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-text">Average Rating</span>
+                    </div>
+                </div>
+                <button class="cta-button animate__animated animate__pulse animate__infinite">
+                    <i class="fas fa-search"></i> Find Your Instructor
+                </button>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card1">
+                    <img src="C:\Users\mohan\OneDrive\Desktop\tarcin-instructor-profiles\rajesh.jpg" alt="Rajesh">
+                    <div class="card-info">
+                        <span>Rajesh K.</span>
+                        <small>Full Stack</small>
+                    </div>
+                </div>
+                <div class="floating-card card2">
+                    <img src="C:\Users\mohan\OneDrive\Desktop\tarcin-instructor-profiles\priya.jpg" alt="Priya">
+                    <div class="card-info">
+                        <span>Priya S.</span>
+                        <small>Data Science</small>
+                    </div>
+                </div>
+                <div class="floating-card card3">
+                    <img src="C:\Users\mohan\OneDrive\Desktop\tarcin-instructor-profiles\amit.jpg" alt="Amit">
+                    <div class="card-info">
+                        <span>Amit P.</span>
+                        <small>Cloud Expert</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <div class="container">
+            <!-- SEARCH & FILTER SECTION -->
+            <section class="search-section">
+                <div class="search-container">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search instructors by name, skill, or technology...">
+                        <button class="search-btn">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <label><i class="fas fa-filter"></i> Filter by:</label>
+                            <div class="filter-chips">
+                                <button class="filter-chip active" data-filter="all">All</button>
+                                <button class="filter-chip" data-filter="web">
+                                    <i class="fas fa-code"></i> Web Dev
+                                </button>
+                                <button class="filter-chip" data-filter="data">
+                                    <i class="fas fa-chart-line"></i> Data Science
+                                </button>
+                                <button class="filter-chip" data-filter="cloud">
+                                    <i class="fas fa-cloud"></i> Cloud & DevOps
+                                </button>
+                                <button class="filter-chip" data-filter="mobile">
+                                    <i class="fas fa-mobile-alt"></i> Mobile
+                                </button>
+                                <button class="filter-chip" data-filter="design">
+                                    <i class="fas fa-palette"></i> UI/UX Design
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="sort-options">
+                            <label>Sort by:</label>
+                            <select id="sortSelect">
+                                <option value="rating">Highest Rating</option>
+                                <option value="experience">Most Experience</option>
+                                <option value="students">Most Students</option>
+                                <option value="name">Name A-Z</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STATS BAR -->
+            <div class="live-stats">
+                <div class="live-stat">
+                    <i class="fas fa-user-graduate"></i>
+                    <div>
+                        <span class="live-number" id="onlineCount">24</span>
+                        <span class="live-label">Online Now</span>
+                    </div>
+                </div>
+                <div class="live-stat">
+                    <i class="fas fa-play-circle"></i>
+                    <div>
+                        <span class="live-number" id="courseCount">85</span>
+                        <span class="live-label">Live Courses</span>
+                    </div>
+                </div>
+                <div class="live-stat">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <span class="live-number" id="availableCount">6</span>
+                        <span class="live-label">Available Today</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INSTRUCTORS GRID -->
+            <section class="instructors-section">
+                <h2 class="section-title">
+                    <i class="fas fa-users"></i> Meet Our Expert Instructors
+                    <span class="badge" id="instructorCount">6</span>
+                </h2>
+                <p class="section-subtitle">Learn directly from professionals working at top tech companies</p>
+                
+                <div class="instructors-grid" id="instructorsGrid">
+                    <!-- Cards will be loaded by JavaScript -->
+                </div>
+                
+                <div class="load-more">
+                    <button id="loadMoreBtn" class="load-btn">
+                        <i class="fas fa-plus"></i> Load More Instructors
+                    </button>
+                </div>
+            </section>
+
+            <!-- FEATURES SECTION -->
+            <section class="features-section">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Live Sessions</h3>
+                    <p>Interactive live classes with Q&A sessions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Real Projects</h3>
+                    <p>Work on industry-relevant projects</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certification</h3>
+                    <p>Get recognized certificates upon completion</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Career Support</h3>
+                    <p>Resume building and interview preparation</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> LearnPro</h3>
+                    <p>Connecting students with industry experts for quality education.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#">All Instructors</a>
+                    <a href="#">Course Catalog</a>
+                    <a href="#">Student Reviews</a>
+                    <a href="#">Become an Instructor</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> contact@learnpro.com</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LearnPro. All rights reserved. | Designed with <i class="fas fa-heart"></i> for better learning</p>
+                <p>Total Visitors: <span id="visitorCount">1,245</span> | Page Demo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- SCRIPTS -->
+    <script src="script.js"></script>
+</body>
+</html>
